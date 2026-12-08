@@ -1,0 +1,22 @@
+
+services:
+
+  ecommerce-etl:
+
+    build: .
+
+    container_name: ecommerce-etl-pipeline
+
+    env_file:
+      - .env
+
+    environment:
+      DB_HOST: host.docker.internal
+      DB_PORT: 3306
+
+    volumes:
+      - ./logs:/app/logs
+      - ./data/raw:/app/data/raw
+      - ./data/processed:/app/data/processed
+
+    restart: "no"

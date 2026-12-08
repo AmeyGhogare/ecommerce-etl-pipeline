@@ -1,0 +1,12 @@
+
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.env
+logs/
+data/raw/
+data/processed/
+.pytest_cache/
+.vscode/
